@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-21T23:27",
+ "updated": "2026-12-02T01:46",
  "default_phase": "sealed",
  "phases": {
   "sealed": {
@@ -14,16 +14,23 @@
      "label": "Top-5 subject-aggregated",
      "higher": true,
      "color": "#0072B2",
-     "participants": 871,
+     "participants": 872,
      "prec": 6,
      "leader": {
-      "team": "iso_simon",
-      "user": "iso_simon",
-      "model": "isoolast",
-      "score": 0.001398,
-      "date": "2026-11-21T08:55"
+      "team": "Lucky Jinx",
+      "user": "zhangjinxian",
+      "model": "",
+      "score": 0.001433,
+      "date": "2026-11-21T22:13"
      },
      "rows": [
+      {
+       "team": "Lucky Jinx",
+       "user": "zhangjinxian",
+       "model": "",
+       "score": 0.001433,
+       "date": "2026-11-21T22:13"
+      },
       {
        "team": "iso_simon",
        "user": "iso_simon",
@@ -39,11 +46,11 @@
        "date": "2026-11-21T04:31"
       },
       {
-       "team": "Lucky Jinx",
-       "user": "zhangjinxian",
+       "team": "_ares_",
+       "user": "_ares_",
        "model": "",
-       "score": 0.00137,
-       "date": "2026-11-21T03:18"
+       "score": 0.001378,
+       "date": "2026-11-21T21:33"
       },
       {
        "team": "jmokim",
@@ -109,18 +116,18 @@
        "date": "2026-11-21T14:59"
       },
       {
-       "team": "_ares_",
-       "user": "_ares_",
-       "model": "",
-       "score": 0.001221,
-       "date": "2026-11-10T11:55"
-      },
-      {
        "team": "IIT Vision Lab",
        "user": "Yenuli_Sooriyaarachchi",
        "model": "",
        "score": 0.001213,
        "date": "2026-11-20T21:33"
+      },
+      {
+       "team": "alixlam1",
+       "user": "alixlam1",
+       "model": "Indy",
+       "score": 0.001205,
+       "date": "2026-11-21T21:11"
       },
       {
        "team": "MannasAI",
@@ -210,8 +217,8 @@
        "team": "arqin",
        "user": "arqin",
        "model": "",
-       "score": 0.001093,
-       "date": "2026-11-19T00:19"
+       "score": 0.001099,
+       "date": "2026-11-21T20:53"
       },
       {
        "team": "aimarsilvan",
@@ -219,13 +226,6 @@
        "model": "t1-d",
        "score": 0.001092,
        "date": "2026-11-15T03:35"
-      },
-      {
-       "team": "alixlam1",
-       "user": "alixlam1",
-       "model": "",
-       "score": 0.00109,
-       "date": "2026-11-16T07:49"
       },
       {
        "team": "tom_ml",
@@ -333,11 +333,25 @@
        "date": "2026-11-21T16:15"
       },
       {
+       "team": "Managers",
+       "user": "paupre",
+       "model": "sfinal",
+       "score": 0.000982,
+       "date": "2026-11-21T21:23"
+      },
+      {
        "team": "futuer",
        "user": "futuer",
        "model": "",
        "score": 0.000974,
        "date": "2026-11-14T04:04"
+      },
+      {
+       "team": "IITBHU-RIT",
+       "user": "rommel",
+       "model": "",
+       "score": 0.00097,
+       "date": "2026-11-21T21:12"
       },
       {
        "team": "prml",
@@ -417,13 +431,6 @@
        "date": "2026-11-08T22:45"
       },
       {
-       "team": "IITBHU-RIT",
-       "user": "rommel",
-       "model": "",
-       "score": 0.000923,
-       "date": "2026-11-13T03:39"
-      },
-      {
        "team": "thesmasher4459",
        "user": "thesmasher4459",
        "model": "",
@@ -452,6 +459,13 @@
        "date": "2026-11-21T11:01"
       },
       {
+       "team": "visualtranslators",
+       "user": "Leafy._.Chan",
+       "model": "",
+       "score": 0.000895,
+       "date": "2026-11-21T21:01"
+      },
+      {
        "team": "zxg686",
        "user": "zxg686",
        "model": "try2",
@@ -459,11 +473,11 @@
        "date": "2026-11-05T04:52"
       },
       {
-       "team": "bpm",
+       "team": "smehra",
        "user": "smehra",
-       "model": "vivid_bpm2",
-       "score": 0.000885,
-       "date": "2026-11-09T17:35"
+       "model": "",
+       "score": 0.000889,
+       "date": "2026-11-21T22:56"
       },
       {
        "team": "capybaralulu",
@@ -578,6 +592,13 @@
        "date": "2026-11-19T23:07"
       },
       {
+       "team": "beizai",
+       "user": "beizai",
+       "model": "",
+       "score": 0.000834,
+       "date": "2026-11-21T21:56"
+      },
+      {
        "team": "loveisp",
        "user": "loveisp",
        "model": "test",
@@ -655,11 +676,11 @@
        "date": "2026-11-19T15:47"
       },
       {
-       "team": "mahtaao",
+       "team": "PretrainMAXxing",
        "user": "mahtaao",
        "model": "",
        "score": 0.000791,
-       "date": "2026-11-16T15:47"
+       "date": "2026-11-21T22:30"
       },
       {
        "team": "firsteam",
@@ -690,18 +711,18 @@
        "date": "2026-11-09T15:44"
       },
       {
+       "team": "ECoGX",
+       "user": "yassine_zaoui",
+       "model": "Final shot",
+       "score": 0.000772,
+       "date": "2026-11-21T21:13"
+      },
+      {
        "team": "shoni_ai",
        "user": "shoni_ai",
        "model": "",
        "score": 0.000758,
        "date": "2026-11-13T17:16"
-      },
-      {
-       "team": "ECoGX",
-       "user": "yassine_zaoui",
-       "model": "",
-       "score": 0.000756,
-       "date": "2026-11-19T21:28"
       },
       {
        "team": "sisfuse",
@@ -723,13 +744,6 @@
        "model": "",
        "score": 0.000752,
        "date": "2026-11-20T23:00"
-      },
-      {
-       "team": "visualtranslators",
-       "user": "Leafy._.Chan",
-       "model": "",
-       "score": 0.00075,
-       "date": "2026-11-06T11:35"
       },
       {
        "team": "yufeng",
@@ -792,7 +806,7 @@
        "user": "rsantana",
        "model": "",
        "score": 0.000683,
-       "date": "2026-11-14T20:30"
+       "date": "2026-11-14T19:30"
       },
       {
        "team": "omarshaban",
@@ -835,6 +849,13 @@
        "model": "",
        "score": 0.000654,
        "date": "2026-11-07T11:11"
+      },
+      {
+       "team": "dennisqian",
+       "user": "dennisqian",
+       "model": "Local8CNN2REVE",
+       "score": 0.000652,
+       "date": "2026-11-21T20:45"
       },
       {
        "team": "jiajian_zhu",
@@ -881,9 +902,16 @@
       {
        "team": "magnusgp",
        "user": "magnusgp",
-       "model": "NICE_FT",
+       "model": "NICE",
        "score": 0.000614,
-       "date": "2026-11-20T13:29"
+       "date": "2026-11-19T14:23"
+      },
+      {
+       "team": "lemonli",
+       "user": "lemonli",
+       "model": "",
+       "score": 0.000605,
+       "date": "2026-11-21T19:55"
       },
       {
        "team": "kuni05",
@@ -928,13 +956,6 @@
        "date": "2026-11-17T22:09"
       },
       {
-       "team": "lemonli",
-       "user": "lemonli",
-       "model": "",
-       "score": 0.000579,
-       "date": "2026-11-19T09:34"
-      },
-      {
        "team": "ytgao",
        "user": "ytgao",
        "model": "",
@@ -977,13 +998,6 @@
        "date": "2026-11-12T11:11"
       },
       {
-       "team": "Managers",
-       "user": "paupre",
-       "model": "s1",
-       "score": 0.00051,
-       "date": "2026-11-06T12:16"
-      },
-      {
        "team": "Halcyon",
        "user": "northwind",
        "model": "hx-t1-s1",
@@ -996,13 +1010,6 @@
        "model": "sub1",
        "score": 0.00051,
        "date": "2026-11-12T23:56"
-      },
-      {
-       "team": "beizai",
-       "user": "beizai",
-       "model": "",
-       "score": 0.000508,
-       "date": "2026-11-20T07:18"
       },
       {
        "team": "bochen",
@@ -1201,6 +1208,13 @@
        "date": "2026-11-06T09:10"
       },
       {
+       "team": "dove_",
+       "user": "dove_",
+       "model": "fly dove",
+       "score": 9.6e-05,
+       "date": "2026-11-21T21:05"
+      },
+      {
        "team": "wt12345",
        "user": "wt12345",
        "model": "",
@@ -1245,11 +1259,6 @@
        "team": "jmokim"
       },
       {
-       "date": "2026-11-21T03:18",
-       "score": 0.00137,
-       "team": "Lucky Jinx"
-      },
-      {
        "date": "2026-11-21T04:31",
        "score": 0.001384,
        "team": "cchen847"
@@ -1258,6 +1267,11 @@
        "date": "2026-11-21T08:55",
        "score": 0.001398,
        "team": "iso_simon"
+      },
+      {
+       "date": "2026-11-21T22:13",
+       "score": 0.001433,
+       "team": "Lucky Jinx"
       }
      ]
     },
@@ -1270,16 +1284,23 @@
      "label": "Cell-mean balanced accuracy",
      "higher": true,
      "color": "#009E73",
-     "participants": 1198,
+     "participants": 1199,
      "prec": 3,
      "leader": {
-      "team": "nobelsu",
-      "user": "nobelsu",
+      "team": "desmondzee",
+      "user": "desmondzee",
       "model": "",
-      "score": 0.872,
-      "date": "2026-11-20T21:54"
+      "score": 0.873,
+      "date": "2026-11-21T19:33"
      },
      "rows": [
+      {
+       "team": "desmondzee",
+       "user": "desmondzee",
+       "model": "",
+       "score": 0.873,
+       "date": "2026-11-21T19:33"
+      },
       {
        "team": "nobelsu",
        "user": "nobelsu",
@@ -1316,13 +1337,6 @@
        "date": "2026-11-21T07:05"
       },
       {
-       "team": "desmondzee",
-       "user": "desmondzee",
-       "model": "",
-       "score": 0.859,
-       "date": "2026-11-19T09:53"
-      },
-      {
        "team": "arkwle",
        "user": "arkwle",
        "model": "",
@@ -1337,6 +1351,13 @@
        "date": "2026-11-11T00:50"
       },
       {
+       "team": "xmqxmq",
+       "user": "xmqxmq",
+       "model": "",
+       "score": 0.845,
+       "date": "2026-11-21T21:32"
+      },
+      {
        "team": "zhuc0626",
        "user": "zhuc0626",
        "model": "",
@@ -1344,11 +1365,18 @@
        "date": "2026-11-21T18:37"
       },
       {
-       "team": "xmqxmq",
-       "user": "xmqxmq",
+       "team": "s_boehler",
+       "user": "s_boehler",
+       "model": "Session-Adaptive EEG Ensemble",
+       "score": 0.844,
+       "date": "2026-11-21T21:32"
+      },
+      {
+       "team": "panagiotis_levedogiannis",
+       "user": "panagiotis_levedogiannis",
        "model": "",
        "score": 0.844,
-       "date": "2026-11-20T23:49"
+       "date": "2026-11-21T21:01"
       },
       {
        "team": "liuyin",
@@ -1356,6 +1384,13 @@
        "model": "T3W25",
        "score": 0.844,
        "date": "2026-11-21T14:27"
+      },
+      {
+       "team": "hoangcongst",
+       "user": "hoangcongst",
+       "model": "plynkdata_htc_c703",
+       "score": 0.842,
+       "date": "2026-11-21T22:37"
       },
       {
        "team": "panagiotis_levedogiannis",
@@ -1386,6 +1421,13 @@
        "date": "2026-11-21T13:00"
       },
       {
+       "team": "anarghya",
+       "user": "anarghya",
+       "model": "",
+       "score": 0.837,
+       "date": "2026-11-21T22:09"
+      },
+      {
        "team": "kyalcin",
        "user": "kyalcin",
        "model": "game_over_squids",
@@ -1414,32 +1456,11 @@
        "date": "2026-11-21T00:29"
       },
       {
-       "team": "anarghya",
-       "user": "anarghya",
-       "model": "",
-       "score": 0.833,
-       "date": "2026-11-20T17:08"
-      },
-      {
        "team": "ulackconviction",
        "user": "ulackconviction",
        "model": "r22a_cand",
        "score": 0.83,
        "date": "2026-11-21T02:01"
-      },
-      {
-       "team": "s_boehler",
-       "user": "s_boehler",
-       "model": "v6.6cap250",
-       "score": 0.83,
-       "date": "2026-11-18T17:45"
-      },
-      {
-       "team": "hoangcongst",
-       "user": "hoangcongst",
-       "model": "htc676",
-       "score": 0.83,
-       "date": "2026-11-20T20:29"
       },
       {
        "team": "PlynkData",
@@ -1493,9 +1514,9 @@
       {
        "team": "lorenzoveronese",
        "user": "lorenzoveronese",
-       "model": "v5_Ca2",
+       "model": "Sub7",
        "score": 0.823,
-       "date": "2026-11-19T19:17"
+       "date": "2026-11-21T19:41"
       },
       {
        "team": "cool_eeg_winner",
@@ -1503,6 +1524,13 @@
        "model": "",
        "score": 0.822,
        "date": "2026-11-17T02:11"
+      },
+      {
+       "team": "NeuroMath",
+       "user": "neuromath_at",
+       "model": "",
+       "score": 0.821,
+       "date": "2026-11-21T21:45"
       },
       {
        "team": "in-virtualis",
@@ -1533,6 +1561,13 @@
        "date": "2026-11-15T06:05"
       },
       {
+       "team": "Cortix",
+       "user": "ken001111",
+       "model": "Cortix gate-m50-qda-branchfit + shallow ensemble blend w0.2",
+       "score": 0.816,
+       "date": "2026-11-21T19:27"
+      },
+      {
        "team": "peiyu-liu",
        "user": "peiyu-liu",
        "model": "EEG finally makes me crazy...",
@@ -1545,13 +1580,6 @@
        "model": "",
        "score": 0.816,
        "date": "2026-11-20T14:54"
-      },
-      {
-       "team": "NeuroMath",
-       "user": "neuromath_at",
-       "model": "",
-       "score": 0.813,
-       "date": "2026-11-20T21:04"
       },
       {
        "team": "dshimizu",
@@ -1587,6 +1615,13 @@
        "model": "entry-07",
        "score": 0.811,
        "date": "2026-11-21T18:25"
+      },
+      {
+       "team": "donghoeheo",
+       "user": "donghoeheo",
+       "model": "",
+       "score": 0.81,
+       "date": "2026-11-21T21:11"
       },
       {
        "team": "hocpoc",
@@ -1715,6 +1750,13 @@
        "date": "2026-11-20T21:29"
       },
       {
+       "team": "_z10n_",
+       "user": "_z10n_",
+       "model": "",
+       "score": 0.803,
+       "date": "2026-11-21T20:00"
+      },
+      {
        "team": "kdhanda",
        "user": "kdhanda",
        "model": "v10T2",
@@ -1813,6 +1855,13 @@
        "date": "2026-11-05T09:16"
       },
       {
+       "team": "ECoGX",
+       "user": "ripunjay_kumar",
+       "model": "wavespd_afbr_fusion_v2",
+       "score": 0.798,
+       "date": "2026-11-21T22:47"
+      },
+      {
        "team": "mersad",
        "user": "mersad",
        "model": "L1",
@@ -1852,7 +1901,7 @@
        "user": "mahtaao",
        "model": "",
        "score": 0.795,
-       "date": "2026-11-20T23:12"
+       "date": "2026-11-21T20:56"
       },
       {
        "team": "zhiyuanzhao",
@@ -1860,13 +1909,6 @@
        "model": "",
        "score": 0.795,
        "date": "2026-11-21T03:35"
-      },
-      {
-       "team": "_z10n_",
-       "user": "_z10n_",
-       "model": "",
-       "score": 0.794,
-       "date": "2026-11-19T18:58"
       },
       {
        "team": "PurvKabaria",
@@ -1925,6 +1967,13 @@
        "date": "2026-11-17T07:08"
       },
       {
+       "team": "tiim",
+       "user": "iatosh",
+       "model": "SlowHybrid-Adapt1.0-Known",
+       "score": 0.791,
+       "date": "2026-11-21T22:52"
+      },
+      {
        "team": "benedettagambosi",
        "user": "benedettagambosi",
        "model": "",
@@ -1944,20 +1993,6 @@
        "model": "",
        "score": 0.789,
        "date": "2026-11-13T02:28"
-      },
-      {
-       "team": "MINDLAB",
-       "user": "donghoeheo",
-       "model": "",
-       "score": 0.788,
-       "date": "2026-11-16T10:31"
-      },
-      {
-       "team": "tiim",
-       "user": "iatosh",
-       "model": "SlowHybrid-Adapt1.0",
-       "score": 0.787,
-       "date": "2026-11-21T10:37"
       },
       {
        "team": "xxnnnc",
@@ -2044,6 +2079,13 @@
        "date": "2026-11-07T09:55"
       },
       {
+       "team": "\u4e0a\u6d77\u5ff5\u901a\u667a\u80fd\u79d1\u6280\u6709\u9650\u516c\u53f8",
+       "user": "zakirullah",
+       "model": "N-AI-Final",
+       "score": 0.78,
+       "date": "2026-11-21T19:31"
+      },
+      {
        "team": "saltytaro",
        "user": "saltytaro",
        "model": "C1",
@@ -2093,6 +2135,13 @@
        "date": "2026-11-07T02:31"
       },
       {
+       "team": "isemenkov",
+       "user": "isemenkov",
+       "model": "",
+       "score": 0.776,
+       "date": "2026-11-21T22:47"
+      },
+      {
        "team": "glioi",
        "user": "glioi",
        "model": "",
@@ -2119,13 +2168,6 @@
        "model": "",
        "score": 0.774,
        "date": "2026-11-15T01:25"
-      },
-      {
-       "team": "isemenkov",
-       "user": "isemenkov",
-       "model": "",
-       "score": 0.774,
-       "date": "2026-11-21T17:56"
       },
       {
        "team": "pekhnitskaia",
@@ -2205,6 +2247,20 @@
        "date": "2026-11-18T08:21"
       },
       {
+       "team": "ritam_26",
+       "user": "ritam_26",
+       "model": "Tern-final",
+       "score": 0.768,
+       "date": "2026-11-21T22:06"
+      },
+      {
+       "team": "BEST",
+       "user": "willyodysseus",
+       "model": "",
+       "score": 0.768,
+       "date": "2026-11-21T03:48"
+      },
+      {
        "team": "clewri",
        "user": "clewri",
        "model": "",
@@ -2268,13 +2324,6 @@
        "date": "2026-11-14T18:59"
       },
       {
-       "team": "ritam_26",
-       "user": "ritam_26",
-       "model": "Tern-7",
-       "score": 0.762,
-       "date": "2026-11-11T13:59"
-      },
-      {
        "team": "ahmadben",
        "user": "ahmadben",
        "model": "sans_m\u00e9moire",
@@ -2310,13 +2359,6 @@
        "date": "2026-11-17T05:05"
       },
       {
-       "team": "\u4e0a\u6d77\u5ff5\u901a\u667a\u80fd\u79d1\u6280\u6709\u9650\u516c\u53f8",
-       "user": "zakirullah",
-       "model": "N-AI-Z5",
-       "score": 0.756,
-       "date": "2026-11-21T07:07"
-      },
-      {
        "team": "karaesat7",
        "user": "karaesat7",
        "model": "dominasyon",
@@ -2329,6 +2371,13 @@
        "model": "V11a",
        "score": 0.754,
        "date": "2026-11-20T23:47"
+      },
+      {
+       "team": "fairfriend",
+       "user": "fairfriend",
+       "model": "fairfriend-mi-stream-decoder-v5",
+       "score": 0.753,
+       "date": "2026-11-21T21:02"
       },
       {
        "team": "lxyxros",
@@ -2352,13 +2401,6 @@
        "date": "2026-11-16T20:29"
       },
       {
-       "team": "fairfriend",
-       "user": "fairfriend",
-       "model": "mi-stream-decoder-v4",
-       "score": 0.752,
-       "date": "2026-11-21T15:56"
-      },
-      {
        "team": "hongyi",
        "user": "hongyi",
        "model": "S2 spectral half warm8",
@@ -2378,6 +2420,13 @@
        "model": "",
        "score": 0.749,
        "date": "2026-11-17T00:50"
+      },
+      {
+       "team": "yiwang334",
+       "user": "yiwang334",
+       "model": "test",
+       "score": 0.748,
+       "date": "2026-11-21T22:57"
       },
       {
        "team": "whiteram",
@@ -2772,6 +2821,13 @@
        "date": "2026-11-07T10:51"
       },
       {
+       "team": "rahulk",
+       "user": "rahulk",
+       "model": "kestrel",
+       "score": 0.692,
+       "date": "2026-11-21T19:58"
+      },
+      {
        "team": "xcs0406",
        "user": "xcs0406",
        "model": "Track2-v34-CBraMod-Covariance",
@@ -2987,6 +3043,13 @@
        "model": "",
        "score": 0.63,
        "date": "2026-11-09T09:08"
+      },
+      {
+       "team": "\u590d\u65e6\u5927\u5b66AI4S\u6218\u961f",
+       "user": "kenny0611",
+       "model": "",
+       "score": 0.63,
+       "date": "2026-11-21T21:04"
       },
       {
        "team": "roxyrocks",
@@ -3262,13 +3325,6 @@
        "date": "2026-11-05T01:04"
       },
       {
-       "team": "kenny0611",
-       "user": "kenny0611",
-       "model": "",
-       "score": 0.533,
-       "date": "2026-11-08T18:39"
-      },
-      {
        "team": "zhuoyu",
        "user": "zhuoyu",
        "model": "",
@@ -3309,6 +3365,13 @@
        "model": "",
        "score": 0.517,
        "date": "2026-11-20T17:56"
+      },
+      {
+       "team": "peuvrierm",
+       "user": "peuvrierm",
+       "model": "",
+       "score": 0.513,
+       "date": "2026-11-21T20:58"
       },
       {
        "team": "kimjieun",
@@ -3427,11 +3490,6 @@
        "team": "ETRI_EnSeption"
       },
       {
-       "date": "2026-11-19T09:53",
-       "score": 0.859,
-       "team": "desmondzee"
-      },
-      {
        "date": "2026-11-19T19:39",
        "score": 0.86,
        "team": "PNPL"
@@ -3440,6 +3498,11 @@
        "date": "2026-11-20T21:54",
        "score": 0.872,
        "team": "nobelsu"
+      },
+      {
+       "date": "2026-11-21T19:33",
+       "score": 0.873,
+       "team": "desmondzee"
       }
      ]
     },
@@ -3452,16 +3515,23 @@
      "label": "Seen/unseen macro W-bMAE (s)",
      "higher": false,
      "color": "#D55E00",
-     "participants": 899,
+     "participants": 900,
      "prec": 2,
      "leader": {
-      "team": "tcs2012",
-      "user": "tcs2012",
-      "model": "s15",
+      "team": "cool_eeg_winner",
+      "user": "csun8109",
+      "model": "v22f_r05",
       "score": 31.59,
-      "date": "2026-11-20T07:16"
+      "date": "2026-11-21T22:46"
      },
      "rows": [
+      {
+       "team": "cool_eeg_winner",
+       "user": "csun8109",
+       "model": "v22f_r05",
+       "score": 31.59,
+       "date": "2026-11-21T22:46"
+      },
       {
        "team": "tcs2012",
        "user": "tcs2012",
@@ -3491,6 +3561,13 @@
        "date": "2026-11-21T08:30"
       },
       {
+       "team": "KULMIT",
+       "user": "stylmo",
+       "model": "",
+       "score": 31.76,
+       "date": "2026-11-21T22:40"
+      },
+      {
        "team": "MannasAI",
        "user": "Mahir",
        "model": "raj",
@@ -3505,11 +3582,11 @@
        "date": "2026-11-19T12:00"
       },
       {
-       "team": "KULMIT",
-       "user": "stylmo",
-       "model": "",
-       "score": 31.9,
-       "date": "2026-11-21T18:31"
+       "team": "wetiqe",
+       "user": "wetiqe",
+       "model": "OMNI-INTELLEGENCE FINAL VERSION",
+       "score": 31.93,
+       "date": "2026-11-21T19:53"
       },
       {
        "team": "TANXIN",
@@ -3533,6 +3610,13 @@
        "date": "2026-11-21T15:18"
       },
       {
+       "team": "KU_MAILAB",
+       "user": "wooluck98",
+       "model": "",
+       "score": 32.07,
+       "date": "2026-11-21T20:46"
+      },
+      {
        "team": "KULMIT",
        "user": "kkontras",
        "model": "",
@@ -3540,25 +3624,11 @@
        "date": "2026-11-19T21:33"
       },
       {
-       "team": "KU_MAILAB",
-       "user": "wooluck98",
-       "model": "",
-       "score": 32.14,
-       "date": "2026-11-20T15:54"
-      },
-      {
        "team": "ParsaYousefi",
        "user": "ParsaYousefi",
        "model": "",
        "score": 32.14,
        "date": "2026-11-19T12:38"
-      },
-      {
-       "team": "wetiqe",
-       "user": "wetiqe",
-       "model": "OMNI-INTELLEGENCE",
-       "score": 32.25,
-       "date": "2026-11-21T12:42"
       },
       {
        "team": "YX",
@@ -3694,6 +3764,13 @@
        "date": "2026-11-19T23:10"
       },
       {
+       "team": "mehular",
+       "user": "mehular",
+       "model": "",
+       "score": 33.08,
+       "date": "2026-11-21T22:02"
+      },
+      {
        "team": "InsomniadB",
        "user": "behradbeyglo",
        "model": "",
@@ -3708,11 +3785,11 @@
        "date": "2026-11-21T07:07"
       },
       {
-       "team": "mehular",
-       "user": "mehular",
+       "team": "LIN-BTU-AI",
+       "user": "mkuhn99",
        "model": "",
-       "score": 33.19,
-       "date": "2026-11-21T15:25"
+       "score": 33.13,
+       "date": "2026-11-21T22:13"
       },
       {
        "team": "Les Corps Calleux",
@@ -3732,8 +3809,8 @@
        "team": "yongqi",
        "user": "yongqi",
        "model": "",
-       "score": 33.31,
-       "date": "2026-11-21T10:45"
+       "score": 33.26,
+       "date": "2026-11-21T22:55"
       },
       {
        "team": "root447",
@@ -3803,14 +3880,7 @@
        "user": "yiguofan",
        "model": "",
        "score": 33.74,
-       "date": "2026-11-20T17:53"
-      },
-      {
-       "team": "LIN-BTU-AI",
-       "user": "mkuhn99",
-       "model": "",
-       "score": 33.75,
-       "date": "2026-11-20T09:22"
+       "date": "2026-11-21T22:28"
       },
       {
        "team": "aimarsilvan",
@@ -3822,9 +3892,9 @@
       {
        "team": "joss-diz",
        "user": "joss-diz",
-       "model": "sealed-07",
-       "score": 34.08,
-       "date": "2026-11-20T08:00"
+       "model": "sealed-10",
+       "score": 33.9,
+       "date": "2026-11-21T20:18"
       },
       {
        "team": "JLShen",
@@ -3832,6 +3902,13 @@
        "model": "9401f16f",
        "score": 34.1,
        "date": "2026-11-18T00:02"
+      },
+      {
+       "team": "chienz48",
+       "user": "chienz48",
+       "model": "",
+       "score": 34.11,
+       "date": "2026-11-21T21:39"
       },
       {
        "team": "deep07",
@@ -3897,6 +3974,13 @@
        "date": "2026-11-21T13:02"
       },
       {
+       "team": "jjlei",
+       "user": "jjlei",
+       "model": "track03_jj_ens_v19",
+       "score": 34.49,
+       "date": "2026-11-21T20:18"
+      },
+      {
        "team": "Swathi Baskar",
        "user": "Swathi Baskar",
        "model": "",
@@ -3909,13 +3993,6 @@
        "model": "useful",
        "score": 34.54,
        "date": "2026-11-21T16:42"
-      },
-      {
-       "team": "jjlei",
-       "user": "jjlei",
-       "model": "track03_jj_ens_v16",
-       "score": 34.62,
-       "date": "2026-11-19T19:34"
       },
       {
        "team": "juntangw",
@@ -3932,6 +4009,13 @@
        "date": "2026-11-21T08:00"
       },
       {
+       "team": "ugotanielian",
+       "user": "ugotanielian",
+       "model": "12",
+       "score": 34.77,
+       "date": "2026-11-21T22:10"
+      },
+      {
        "team": "perenn1s",
        "user": "perenn1s",
        "model": "",
@@ -3939,11 +4023,11 @@
        "date": "2026-11-19T03:27"
       },
       {
-       "team": "chienz48",
-       "user": "chienz48",
+       "team": "alpzn",
+       "user": "alpzn",
        "model": "",
-       "score": 34.88,
-       "date": "2026-11-20T21:04"
+       "score": 34.92,
+       "date": "2026-11-21T21:49"
       },
       {
        "team": "agipilled",
@@ -3953,6 +4037,13 @@
        "date": "2026-11-21T10:40"
       },
       {
+       "team": "issambenamara",
+       "user": "issambenamara",
+       "model": "",
+       "score": 35.08,
+       "date": "2026-11-21T20:56"
+      },
+      {
        "team": "huaning",
        "user": "huaning",
        "model": "",
@@ -3960,25 +4051,11 @@
        "date": "2026-11-21T03:17"
       },
       {
-       "team": "ugotanielian",
-       "user": "ugotanielian",
-       "model": "9",
-       "score": 35.23,
-       "date": "2026-11-20T11:30"
-      },
-      {
-       "team": "alpzn",
-       "user": "alpzn",
-       "model": "",
-       "score": 35.23,
-       "date": "2026-11-21T19:24"
-      },
-      {
        "team": "dunktra",
        "user": "dunktra",
        "model": "",
-       "score": 35.27,
-       "date": "2026-11-19T01:11"
+       "score": 35.24,
+       "date": "2026-11-21T20:12"
       },
       {
        "team": "rod_ferro",
@@ -4177,6 +4254,13 @@
        "date": "2026-11-18T14:15"
       },
       {
+       "team": "murakami-shoya",
+       "user": "murakami-shoya",
+       "model": "",
+       "score": 36.84,
+       "date": "2026-11-21T22:55"
+      },
+      {
        "team": "shrutz",
        "user": "shrutz",
        "model": "staged_gru_two_readers",
@@ -4219,6 +4303,13 @@
        "date": "2026-11-18T10:07"
       },
       {
+       "team": "SITBCI",
+       "user": "pengwanning",
+       "model": "",
+       "score": 37.19,
+       "date": "2026-11-21T22:26"
+      },
+      {
        "team": "sudharshan",
        "user": "sudharshan",
        "model": "",
@@ -4257,8 +4348,8 @@
        "team": "edgartejerina",
        "user": "edgartejerina",
        "model": "",
-       "score": 37.73,
-       "date": "2026-11-20T23:12"
+       "score": 37.66,
+       "date": "2026-11-21T22:47"
       },
       {
        "team": "pavlos",
@@ -4331,13 +4422,6 @@
        "date": "2026-11-19T04:05"
       },
       {
-       "team": "murakami-shoya",
-       "user": "murakami-shoya",
-       "model": "",
-       "score": 38.67,
-       "date": "2026-11-21T19:05"
-      },
-      {
        "team": "kristal",
        "user": "kristal",
        "model": "",
@@ -4371,6 +4455,13 @@
        "model": "",
        "score": 38.95,
        "date": "2026-11-21T15:04"
+      },
+      {
+       "team": "jarmckcai",
+       "user": "jarmckcai",
+       "model": "Causal Muse Crop Robust Near Expert",
+       "score": 39.21,
+       "date": "2026-11-21T22:56"
       },
       {
        "team": "quoc-emotiv",
@@ -4429,11 +4520,25 @@
        "date": "2026-11-20T19:30"
       },
       {
+       "team": "isemenkov",
+       "user": "isemenkov",
+       "model": "",
+       "score": 39.99,
+       "date": "2026-11-21T22:48"
+      },
+      {
        "team": "Coconut Lassi",
        "user": "harizz076",
        "model": "",
        "score": 40.03,
        "date": "2026-11-11T12:08"
+      },
+      {
+       "team": "jonnyschindler",
+       "user": "jonnyschindler",
+       "model": "",
+       "score": 40.04,
+       "date": "2026-11-21T22:52"
       },
       {
        "team": "sudharsan-22",
@@ -4492,13 +4597,6 @@
        "date": "2026-11-17T08:01"
       },
       {
-       "team": "csun8109",
-       "user": "csun8109",
-       "model": "q35",
-       "score": 40.83,
-       "date": "2026-11-15T20:35"
-      },
-      {
        "team": "efelez15",
        "user": "efelez15",
        "model": "",
@@ -4548,13 +4646,6 @@
        "date": "2026-11-19T01:00"
       },
       {
-       "team": "jonnyschindler",
-       "user": "jonnyschindler",
-       "model": "",
-       "score": 41.95,
-       "date": "2026-11-21T18:54"
-      },
-      {
        "team": "ismail_sutdonduran",
        "user": "ismail_sutdonduran",
        "model": "ensemble_full_3seed",
@@ -4583,13 +4674,6 @@
        "date": "2026-11-21T14:39"
       },
       {
-       "team": "isemenkov",
-       "user": "isemenkov",
-       "model": "",
-       "score": 42.54,
-       "date": "2026-11-18T21:44"
-      },
-      {
        "team": "wangpj",
        "user": "wangpj",
        "model": "",
@@ -4609,6 +4693,13 @@
        "model": "",
        "score": 42.74,
        "date": "2026-11-18T18:11"
+      },
+      {
+       "team": "noamsgl",
+       "user": "noamsgl",
+       "model": "LSA-Filterbank ctx600p4 feat (98e74d24 s33)",
+       "score": 42.75,
+       "date": "2026-11-21T19:51"
       },
       {
        "team": "saltytaro",
@@ -5015,19 +5106,19 @@
      "participants": 743,
      "prec": 2,
      "leader": {
-      "team": "MindLab",
-      "user": "MindLab",
+      "team": "MIND Lab @ SJTU",
+      "user": "Chenyun Dai",
       "model": "",
-      "score": 13.54,
-      "date": "2026-11-19T15:21"
+      "score": 13.48,
+      "date": "2026-11-21T17:49"
      },
      "rows": [
       {
-       "team": "MindLab",
-       "user": "MindLab",
+       "team": "MIND Lab @ SJTU",
+       "user": "Chenyun Dai",
        "model": "",
-       "score": 13.54,
-       "date": "2026-11-19T15:21"
+       "score": 13.48,
+       "date": "2026-11-21T17:49"
       },
       {
        "team": "tom_ml",
@@ -5044,6 +5135,20 @@
        "date": "2026-11-21T14:38"
       },
       {
+       "team": "comradepepega",
+       "user": "comradepepega",
+       "model": "",
+       "score": 13.7,
+       "date": "2026-11-21T19:56"
+      },
+      {
+       "team": "CortixAI",
+       "user": "suliwang",
+       "model": "",
+       "score": 13.7,
+       "date": "2026-11-21T22:32"
+      },
+      {
        "team": "PretrainMAXxing",
        "user": "JustusMzB",
        "model": "\u2570(\u00b0\u25bd\u00b0)\u256fPose-Mogger\u2570(\u00b0\u25bd\u00b0)\u256f",
@@ -5056,13 +5161,6 @@
        "model": "openemg.org",
        "score": 13.78,
        "date": "2026-11-21T16:28"
-      },
-      {
-       "team": "CortixAI",
-       "user": "suliwang",
-       "model": "",
-       "score": 13.82,
-       "date": "2026-11-20T23:01"
       },
       {
        "team": "JLShen",
@@ -5114,13 +5212,6 @@
        "date": "2026-11-16T00:52"
       },
       {
-       "team": "comradepepega",
-       "user": "comradepepega",
-       "model": "",
-       "score": 14.09,
-       "date": "2026-11-17T19:08"
-      },
-      {
        "team": "vittoriaoberto",
        "user": "vittoriaoberto",
        "model": "",
@@ -5168,6 +5259,13 @@
        "model": "",
        "score": 14.22,
        "date": "2026-11-20T16:00"
+      },
+      {
+       "team": "azzzeret",
+       "user": "azzzeret",
+       "model": "Aligned ensemble",
+       "score": 14.23,
+       "date": "2026-11-21T20:42"
       },
       {
        "team": "Tekra labs",
@@ -5275,18 +5373,18 @@
        "date": "2026-11-21T03:03"
       },
       {
+       "team": "bpm",
+       "user": "yenho",
+       "model": "",
+       "score": 14.68,
+       "date": "2026-11-21T21:05"
+      },
+      {
        "team": "tengjiaoyu",
        "user": "tengjiaoyu",
        "model": "submission1",
        "score": 14.69,
        "date": "2026-11-04T23:16"
-      },
-      {
-       "team": "azzzeret",
-       "user": "azzzeret",
-       "model": "Spectral mix",
-       "score": 14.71,
-       "date": "2026-11-19T18:27"
       },
       {
        "team": "zenbeads",
@@ -5422,6 +5520,13 @@
        "date": "2026-11-21T00:11"
       },
       {
+       "team": "LY",
+       "user": "LY",
+       "model": "",
+       "score": 15.14,
+       "date": "2026-11-21T22:12"
+      },
+      {
        "team": "chenyefei",
        "user": "chenyefei",
        "model": "",
@@ -5455,13 +5560,6 @@
        "model": "test_final",
        "score": 15.21,
        "date": "2026-11-21T16:41"
-      },
-      {
-       "team": "yenho",
-       "user": "yenho",
-       "model": "bpm",
-       "score": 15.25,
-       "date": "2026-11-12T20:56"
       },
       {
        "team": "Olymatrix",
@@ -5541,13 +5639,6 @@
        "date": "2026-11-09T09:18"
       },
       {
-       "team": "LY",
-       "user": "LY",
-       "model": "",
-       "score": 15.54,
-       "date": "2026-11-18T14:13"
-      },
-      {
        "team": "YX",
        "user": "YX",
        "model": "",
@@ -5560,6 +5651,13 @@
        "model": "",
        "score": 15.57,
        "date": "2026-11-21T17:29"
+      },
+      {
+       "team": "isemenkov",
+       "user": "isemenkov",
+       "model": "",
+       "score": 15.59,
+       "date": "2026-11-21T22:09"
       },
       {
        "team": "abe_lincoln",
@@ -5625,13 +5723,6 @@
        "date": "2026-11-18T16:38"
       },
       {
-       "team": "isemenkov",
-       "user": "isemenkov",
-       "model": "",
-       "score": 15.77,
-       "date": "2026-11-21T16:35"
-      },
-      {
        "team": "emilzawistowski",
        "user": "emilzawistowski",
        "model": "submissions/final10_v6_98k4_196k4.zip",
@@ -5688,11 +5779,25 @@
        "date": "2026-11-06T06:55"
       },
       {
+       "team": "KU_MAILAB",
+       "user": "jmokim",
+       "model": "CM_LastDancd",
+       "score": 15.89,
+       "date": "2026-11-21T21:59"
+      },
+      {
        "team": "nan-he",
        "user": "nan-he",
        "model": "",
        "score": 15.9,
        "date": "2026-11-20T17:15"
+      },
+      {
+       "team": "rohitravi",
+       "user": "rohitravi",
+       "model": "",
+       "score": 15.9,
+       "date": "2026-11-21T21:07"
       },
       {
        "team": "ttt5600",
@@ -5870,6 +5975,13 @@
        "date": "2026-11-20T10:08"
       },
       {
+       "team": "igorrr",
+       "user": "igorrr",
+       "model": "",
+       "score": 16.43,
+       "date": "2026-11-21T19:27"
+      },
+      {
        "team": "noiroao",
        "user": "noiroao",
        "model": "",
@@ -5910,13 +6022,6 @@
        "model": "MultiFoundation-Kalman-EMG2Pose",
        "score": 16.47,
        "date": "2026-11-05T06:45"
-      },
-      {
-       "team": "igorrr",
-       "user": "igorrr",
-       "model": "",
-       "score": 16.51,
-       "date": "2026-11-21T04:13"
       },
       {
        "team": "zhangguochang",
@@ -5966,6 +6071,13 @@
        "model": "SpecCore-VEMG2Pose-FullTrain-v1",
        "score": 16.77,
        "date": "2026-11-07T03:14"
+      },
+      {
+       "team": "Swathi Baskar",
+       "user": "Swathi Baskar",
+       "model": "",
+       "score": 16.8,
+       "date": "2026-11-21T20:48"
       },
       {
        "team": "judeswallis",
@@ -6108,13 +6220,6 @@
        "date": "2026-11-15T16:24"
       },
       {
-       "team": "KU_MAILAB",
-       "user": "jmokim",
-       "model": "last dance",
-       "score": 20.19,
-       "date": "2026-11-21T15:09"
-      },
-      {
        "team": "arnaultcaillet",
        "user": "arnaultcaillet",
        "model": "",
@@ -6174,9 +6279,9 @@
        "team": "tom_ml"
       },
       {
-       "date": "2026-11-19T15:21",
-       "score": 13.54,
-       "team": "MindLab"
+       "date": "2026-11-21T17:49",
+       "score": 13.48,
+       "team": "MIND Lab @ SJTU"
       }
      ]
     }
@@ -6194,7 +6299,7 @@
      "label": "Top-5 subject-aggregated",
      "higher": true,
      "color": "#0072B2",
-     "participants": 871,
+     "participants": 872,
      "prec": 6,
      "leader": {
       "team": "kyalcin",
@@ -7287,7 +7392,7 @@
      "label": "Cell-mean balanced accuracy",
      "higher": true,
      "color": "#009E73",
-     "participants": 1198,
+     "participants": 1199,
      "prec": 3,
      "leader": {
       "team": "kyalcin",
@@ -8822,7 +8927,7 @@
      "label": "Recording-mean W-bMAE (s)",
      "higher": false,
      "color": "#D55E00",
-     "participants": 899,
+     "participants": 900,
      "prec": 2,
      "leader": {
       "team": "susupro",
@@ -11096,7 +11201,7 @@
      "label": "Top-5 accuracy",
      "higher": true,
      "color": "#0072B2",
-     "participants": 871,
+     "participants": 872,
      "prec": 6,
      "leader": {
       "team": "hairking",
@@ -11646,7 +11751,7 @@
      "label": "Balanced accuracy",
      "higher": true,
      "color": "#009E73",
-     "participants": 1198,
+     "participants": 1199,
      "prec": 3,
      "leader": {
       "team": "lxyxros",
@@ -12256,7 +12361,7 @@
      "label": "bMAE (s)",
      "higher": false,
      "color": "#D55E00",
-     "participants": 899,
+     "participants": 900,
      "prec": 2,
      "leader": {
       "team": "cedric_cannard",
@@ -13232,16 +13337,23 @@
    "label": "Top-5 subject-aggregated",
    "higher": true,
    "color": "#0072B2",
-   "participants": 871,
+   "participants": 872,
    "prec": 6,
    "leader": {
-    "team": "iso_simon",
-    "user": "iso_simon",
-    "model": "isoolast",
-    "score": 0.001398,
-    "date": "2026-11-21T08:55"
+    "team": "Lucky Jinx",
+    "user": "zhangjinxian",
+    "model": "",
+    "score": 0.001433,
+    "date": "2026-11-21T22:13"
    },
    "rows": [
+    {
+     "team": "Lucky Jinx",
+     "user": "zhangjinxian",
+     "model": "",
+     "score": 0.001433,
+     "date": "2026-11-21T22:13"
+    },
     {
      "team": "iso_simon",
      "user": "iso_simon",
@@ -13257,11 +13369,11 @@
      "date": "2026-11-21T04:31"
     },
     {
-     "team": "Lucky Jinx",
-     "user": "zhangjinxian",
+     "team": "_ares_",
+     "user": "_ares_",
      "model": "",
-     "score": 0.00137,
-     "date": "2026-11-21T03:18"
+     "score": 0.001378,
+     "date": "2026-11-21T21:33"
     },
     {
      "team": "jmokim",
@@ -13327,18 +13439,18 @@
      "date": "2026-11-21T14:59"
     },
     {
-     "team": "_ares_",
-     "user": "_ares_",
-     "model": "",
-     "score": 0.001221,
-     "date": "2026-11-10T11:55"
-    },
-    {
      "team": "IIT Vision Lab",
      "user": "Yenuli_Sooriyaarachchi",
      "model": "",
      "score": 0.001213,
      "date": "2026-11-20T21:33"
+    },
+    {
+     "team": "alixlam1",
+     "user": "alixlam1",
+     "model": "Indy",
+     "score": 0.001205,
+     "date": "2026-11-21T21:11"
     },
     {
      "team": "MannasAI",
@@ -13428,8 +13540,8 @@
      "team": "arqin",
      "user": "arqin",
      "model": "",
-     "score": 0.001093,
-     "date": "2026-11-19T00:19"
+     "score": 0.001099,
+     "date": "2026-11-21T20:53"
     },
     {
      "team": "aimarsilvan",
@@ -13437,13 +13549,6 @@
      "model": "t1-d",
      "score": 0.001092,
      "date": "2026-11-15T03:35"
-    },
-    {
-     "team": "alixlam1",
-     "user": "alixlam1",
-     "model": "",
-     "score": 0.00109,
-     "date": "2026-11-16T07:49"
     },
     {
      "team": "tom_ml",
@@ -13551,11 +13656,25 @@
      "date": "2026-11-21T16:15"
     },
     {
+     "team": "Managers",
+     "user": "paupre",
+     "model": "sfinal",
+     "score": 0.000982,
+     "date": "2026-11-21T21:23"
+    },
+    {
      "team": "futuer",
      "user": "futuer",
      "model": "",
      "score": 0.000974,
      "date": "2026-11-14T04:04"
+    },
+    {
+     "team": "IITBHU-RIT",
+     "user": "rommel",
+     "model": "",
+     "score": 0.00097,
+     "date": "2026-11-21T21:12"
     },
     {
      "team": "prml",
@@ -13635,13 +13754,6 @@
      "date": "2026-11-08T22:45"
     },
     {
-     "team": "IITBHU-RIT",
-     "user": "rommel",
-     "model": "",
-     "score": 0.000923,
-     "date": "2026-11-13T03:39"
-    },
-    {
      "team": "thesmasher4459",
      "user": "thesmasher4459",
      "model": "",
@@ -13670,6 +13782,13 @@
      "date": "2026-11-21T11:01"
     },
     {
+     "team": "visualtranslators",
+     "user": "Leafy._.Chan",
+     "model": "",
+     "score": 0.000895,
+     "date": "2026-11-21T21:01"
+    },
+    {
      "team": "zxg686",
      "user": "zxg686",
      "model": "try2",
@@ -13677,11 +13796,11 @@
      "date": "2026-11-05T04:52"
     },
     {
-     "team": "bpm",
+     "team": "smehra",
      "user": "smehra",
-     "model": "vivid_bpm2",
-     "score": 0.000885,
-     "date": "2026-11-09T17:35"
+     "model": "",
+     "score": 0.000889,
+     "date": "2026-11-21T22:56"
     },
     {
      "team": "capybaralulu",
@@ -13796,6 +13915,13 @@
      "date": "2026-11-19T23:07"
     },
     {
+     "team": "beizai",
+     "user": "beizai",
+     "model": "",
+     "score": 0.000834,
+     "date": "2026-11-21T21:56"
+    },
+    {
      "team": "loveisp",
      "user": "loveisp",
      "model": "test",
@@ -13873,11 +13999,11 @@
      "date": "2026-11-19T15:47"
     },
     {
-     "team": "mahtaao",
+     "team": "PretrainMAXxing",
      "user": "mahtaao",
      "model": "",
      "score": 0.000791,
-     "date": "2026-11-16T15:47"
+     "date": "2026-11-21T22:30"
     },
     {
      "team": "firsteam",
@@ -13908,18 +14034,18 @@
      "date": "2026-11-09T15:44"
     },
     {
+     "team": "ECoGX",
+     "user": "yassine_zaoui",
+     "model": "Final shot",
+     "score": 0.000772,
+     "date": "2026-11-21T21:13"
+    },
+    {
      "team": "shoni_ai",
      "user": "shoni_ai",
      "model": "",
      "score": 0.000758,
      "date": "2026-11-13T17:16"
-    },
-    {
-     "team": "ECoGX",
-     "user": "yassine_zaoui",
-     "model": "",
-     "score": 0.000756,
-     "date": "2026-11-19T21:28"
     },
     {
      "team": "sisfuse",
@@ -13941,13 +14067,6 @@
      "model": "",
      "score": 0.000752,
      "date": "2026-11-20T23:00"
-    },
-    {
-     "team": "visualtranslators",
-     "user": "Leafy._.Chan",
-     "model": "",
-     "score": 0.00075,
-     "date": "2026-11-06T11:35"
     },
     {
      "team": "yufeng",
@@ -14010,7 +14129,7 @@
      "user": "rsantana",
      "model": "",
      "score": 0.000683,
-     "date": "2026-11-14T20:30"
+     "date": "2026-11-14T19:30"
     },
     {
      "team": "omarshaban",
@@ -14053,6 +14172,13 @@
      "model": "",
      "score": 0.000654,
      "date": "2026-11-07T11:11"
+    },
+    {
+     "team": "dennisqian",
+     "user": "dennisqian",
+     "model": "Local8CNN2REVE",
+     "score": 0.000652,
+     "date": "2026-11-21T20:45"
     },
     {
      "team": "jiajian_zhu",
@@ -14099,9 +14225,16 @@
     {
      "team": "magnusgp",
      "user": "magnusgp",
-     "model": "NICE_FT",
+     "model": "NICE",
      "score": 0.000614,
-     "date": "2026-11-20T13:29"
+     "date": "2026-11-19T14:23"
+    },
+    {
+     "team": "lemonli",
+     "user": "lemonli",
+     "model": "",
+     "score": 0.000605,
+     "date": "2026-11-21T19:55"
     },
     {
      "team": "kuni05",
@@ -14146,13 +14279,6 @@
      "date": "2026-11-17T22:09"
     },
     {
-     "team": "lemonli",
-     "user": "lemonli",
-     "model": "",
-     "score": 0.000579,
-     "date": "2026-11-19T09:34"
-    },
-    {
      "team": "ytgao",
      "user": "ytgao",
      "model": "",
@@ -14195,13 +14321,6 @@
      "date": "2026-11-12T11:11"
     },
     {
-     "team": "Managers",
-     "user": "paupre",
-     "model": "s1",
-     "score": 0.00051,
-     "date": "2026-11-06T12:16"
-    },
-    {
      "team": "Halcyon",
      "user": "northwind",
      "model": "hx-t1-s1",
@@ -14214,13 +14333,6 @@
      "model": "sub1",
      "score": 0.00051,
      "date": "2026-11-12T23:56"
-    },
-    {
-     "team": "beizai",
-     "user": "beizai",
-     "model": "",
-     "score": 0.000508,
-     "date": "2026-11-20T07:18"
     },
     {
      "team": "bochen",
@@ -14419,6 +14531,13 @@
      "date": "2026-11-06T09:10"
     },
     {
+     "team": "dove_",
+     "user": "dove_",
+     "model": "fly dove",
+     "score": 9.6e-05,
+     "date": "2026-11-21T21:05"
+    },
+    {
      "team": "wt12345",
      "user": "wt12345",
      "model": "",
@@ -14463,11 +14582,6 @@
      "team": "jmokim"
     },
     {
-     "date": "2026-11-21T03:18",
-     "score": 0.00137,
-     "team": "Lucky Jinx"
-    },
-    {
      "date": "2026-11-21T04:31",
      "score": 0.001384,
      "team": "cchen847"
@@ -14476,6 +14590,11 @@
      "date": "2026-11-21T08:55",
      "score": 0.001398,
      "team": "iso_simon"
+    },
+    {
+     "date": "2026-11-21T22:13",
+     "score": 0.001433,
+     "team": "Lucky Jinx"
     }
    ]
   },
@@ -14488,16 +14607,23 @@
    "label": "Cell-mean balanced accuracy",
    "higher": true,
    "color": "#009E73",
-   "participants": 1198,
+   "participants": 1199,
    "prec": 3,
    "leader": {
-    "team": "nobelsu",
-    "user": "nobelsu",
+    "team": "desmondzee",
+    "user": "desmondzee",
     "model": "",
-    "score": 0.872,
-    "date": "2026-11-20T21:54"
+    "score": 0.873,
+    "date": "2026-11-21T19:33"
    },
    "rows": [
+    {
+     "team": "desmondzee",
+     "user": "desmondzee",
+     "model": "",
+     "score": 0.873,
+     "date": "2026-11-21T19:33"
+    },
     {
      "team": "nobelsu",
      "user": "nobelsu",
@@ -14534,13 +14660,6 @@
      "date": "2026-11-21T07:05"
     },
     {
-     "team": "desmondzee",
-     "user": "desmondzee",
-     "model": "",
-     "score": 0.859,
-     "date": "2026-11-19T09:53"
-    },
-    {
      "team": "arkwle",
      "user": "arkwle",
      "model": "",
@@ -14555,6 +14674,13 @@
      "date": "2026-11-11T00:50"
     },
     {
+     "team": "xmqxmq",
+     "user": "xmqxmq",
+     "model": "",
+     "score": 0.845,
+     "date": "2026-11-21T21:32"
+    },
+    {
      "team": "zhuc0626",
      "user": "zhuc0626",
      "model": "",
@@ -14562,11 +14688,18 @@
      "date": "2026-11-21T18:37"
     },
     {
-     "team": "xmqxmq",
-     "user": "xmqxmq",
+     "team": "s_boehler",
+     "user": "s_boehler",
+     "model": "Session-Adaptive EEG Ensemble",
+     "score": 0.844,
+     "date": "2026-11-21T21:32"
+    },
+    {
+     "team": "panagiotis_levedogiannis",
+     "user": "panagiotis_levedogiannis",
      "model": "",
      "score": 0.844,
-     "date": "2026-11-20T23:49"
+     "date": "2026-11-21T21:01"
     },
     {
      "team": "liuyin",
@@ -14574,6 +14707,13 @@
      "model": "T3W25",
      "score": 0.844,
      "date": "2026-11-21T14:27"
+    },
+    {
+     "team": "hoangcongst",
+     "user": "hoangcongst",
+     "model": "plynkdata_htc_c703",
+     "score": 0.842,
+     "date": "2026-11-21T22:37"
     },
     {
      "team": "panagiotis_levedogiannis",
@@ -14604,6 +14744,13 @@
      "date": "2026-11-21T13:00"
     },
     {
+     "team": "anarghya",
+     "user": "anarghya",
+     "model": "",
+     "score": 0.837,
+     "date": "2026-11-21T22:09"
+    },
+    {
      "team": "kyalcin",
      "user": "kyalcin",
      "model": "game_over_squids",
@@ -14632,32 +14779,11 @@
      "date": "2026-11-21T00:29"
     },
     {
-     "team": "anarghya",
-     "user": "anarghya",
-     "model": "",
-     "score": 0.833,
-     "date": "2026-11-20T17:08"
-    },
-    {
      "team": "ulackconviction",
      "user": "ulackconviction",
      "model": "r22a_cand",
      "score": 0.83,
      "date": "2026-11-21T02:01"
-    },
-    {
-     "team": "s_boehler",
-     "user": "s_boehler",
-     "model": "v6.6cap250",
-     "score": 0.83,
-     "date": "2026-11-18T17:45"
-    },
-    {
-     "team": "hoangcongst",
-     "user": "hoangcongst",
-     "model": "htc676",
-     "score": 0.83,
-     "date": "2026-11-20T20:29"
     },
     {
      "team": "PlynkData",
@@ -14711,9 +14837,9 @@
     {
      "team": "lorenzoveronese",
      "user": "lorenzoveronese",
-     "model": "v5_Ca2",
+     "model": "Sub7",
      "score": 0.823,
-     "date": "2026-11-19T19:17"
+     "date": "2026-11-21T19:41"
     },
     {
      "team": "cool_eeg_winner",
@@ -14721,6 +14847,13 @@
      "model": "",
      "score": 0.822,
      "date": "2026-11-17T02:11"
+    },
+    {
+     "team": "NeuroMath",
+     "user": "neuromath_at",
+     "model": "",
+     "score": 0.821,
+     "date": "2026-11-21T21:45"
     },
     {
      "team": "in-virtualis",
@@ -14751,6 +14884,13 @@
      "date": "2026-11-15T06:05"
     },
     {
+     "team": "Cortix",
+     "user": "ken001111",
+     "model": "Cortix gate-m50-qda-branchfit + shallow ensemble blend w0.2",
+     "score": 0.816,
+     "date": "2026-11-21T19:27"
+    },
+    {
      "team": "peiyu-liu",
      "user": "peiyu-liu",
      "model": "EEG finally makes me crazy...",
@@ -14763,13 +14903,6 @@
      "model": "",
      "score": 0.816,
      "date": "2026-11-20T14:54"
-    },
-    {
-     "team": "NeuroMath",
-     "user": "neuromath_at",
-     "model": "",
-     "score": 0.813,
-     "date": "2026-11-20T21:04"
     },
     {
      "team": "dshimizu",
@@ -14805,6 +14938,13 @@
      "model": "entry-07",
      "score": 0.811,
      "date": "2026-11-21T18:25"
+    },
+    {
+     "team": "donghoeheo",
+     "user": "donghoeheo",
+     "model": "",
+     "score": 0.81,
+     "date": "2026-11-21T21:11"
     },
     {
      "team": "hocpoc",
@@ -14933,6 +15073,13 @@
      "date": "2026-11-20T21:29"
     },
     {
+     "team": "_z10n_",
+     "user": "_z10n_",
+     "model": "",
+     "score": 0.803,
+     "date": "2026-11-21T20:00"
+    },
+    {
      "team": "kdhanda",
      "user": "kdhanda",
      "model": "v10T2",
@@ -15031,6 +15178,13 @@
      "date": "2026-11-05T09:16"
     },
     {
+     "team": "ECoGX",
+     "user": "ripunjay_kumar",
+     "model": "wavespd_afbr_fusion_v2",
+     "score": 0.798,
+     "date": "2026-11-21T22:47"
+    },
+    {
      "team": "mersad",
      "user": "mersad",
      "model": "L1",
@@ -15070,7 +15224,7 @@
      "user": "mahtaao",
      "model": "",
      "score": 0.795,
-     "date": "2026-11-20T23:12"
+     "date": "2026-11-21T20:56"
     },
     {
      "team": "zhiyuanzhao",
@@ -15078,13 +15232,6 @@
      "model": "",
      "score": 0.795,
      "date": "2026-11-21T03:35"
-    },
-    {
-     "team": "_z10n_",
-     "user": "_z10n_",
-     "model": "",
-     "score": 0.794,
-     "date": "2026-11-19T18:58"
     },
     {
      "team": "PurvKabaria",
@@ -15143,6 +15290,13 @@
      "date": "2026-11-17T07:08"
     },
     {
+     "team": "tiim",
+     "user": "iatosh",
+     "model": "SlowHybrid-Adapt1.0-Known",
+     "score": 0.791,
+     "date": "2026-11-21T22:52"
+    },
+    {
      "team": "benedettagambosi",
      "user": "benedettagambosi",
      "model": "",
@@ -15162,20 +15316,6 @@
      "model": "",
      "score": 0.789,
      "date": "2026-11-13T02:28"
-    },
-    {
-     "team": "MINDLAB",
-     "user": "donghoeheo",
-     "model": "",
-     "score": 0.788,
-     "date": "2026-11-16T10:31"
-    },
-    {
-     "team": "tiim",
-     "user": "iatosh",
-     "model": "SlowHybrid-Adapt1.0",
-     "score": 0.787,
-     "date": "2026-11-21T10:37"
     },
     {
      "team": "xxnnnc",
@@ -15262,6 +15402,13 @@
      "date": "2026-11-07T09:55"
     },
     {
+     "team": "\u4e0a\u6d77\u5ff5\u901a\u667a\u80fd\u79d1\u6280\u6709\u9650\u516c\u53f8",
+     "user": "zakirullah",
+     "model": "N-AI-Final",
+     "score": 0.78,
+     "date": "2026-11-21T19:31"
+    },
+    {
      "team": "saltytaro",
      "user": "saltytaro",
      "model": "C1",
@@ -15311,6 +15458,13 @@
      "date": "2026-11-07T02:31"
     },
     {
+     "team": "isemenkov",
+     "user": "isemenkov",
+     "model": "",
+     "score": 0.776,
+     "date": "2026-11-21T22:47"
+    },
+    {
      "team": "glioi",
      "user": "glioi",
      "model": "",
@@ -15337,13 +15491,6 @@
      "model": "",
      "score": 0.774,
      "date": "2026-11-15T01:25"
-    },
-    {
-     "team": "isemenkov",
-     "user": "isemenkov",
-     "model": "",
-     "score": 0.774,
-     "date": "2026-11-21T17:56"
     },
     {
      "team": "pekhnitskaia",
@@ -15423,6 +15570,20 @@
      "date": "2026-11-18T08:21"
     },
     {
+     "team": "ritam_26",
+     "user": "ritam_26",
+     "model": "Tern-final",
+     "score": 0.768,
+     "date": "2026-11-21T22:06"
+    },
+    {
+     "team": "BEST",
+     "user": "willyodysseus",
+     "model": "",
+     "score": 0.768,
+     "date": "2026-11-21T03:48"
+    },
+    {
      "team": "clewri",
      "user": "clewri",
      "model": "",
@@ -15486,13 +15647,6 @@
      "date": "2026-11-14T18:59"
     },
     {
-     "team": "ritam_26",
-     "user": "ritam_26",
-     "model": "Tern-7",
-     "score": 0.762,
-     "date": "2026-11-11T13:59"
-    },
-    {
      "team": "ahmadben",
      "user": "ahmadben",
      "model": "sans_m\u00e9moire",
@@ -15528,13 +15682,6 @@
      "date": "2026-11-17T05:05"
     },
     {
-     "team": "\u4e0a\u6d77\u5ff5\u901a\u667a\u80fd\u79d1\u6280\u6709\u9650\u516c\u53f8",
-     "user": "zakirullah",
-     "model": "N-AI-Z5",
-     "score": 0.756,
-     "date": "2026-11-21T07:07"
-    },
-    {
      "team": "karaesat7",
      "user": "karaesat7",
      "model": "dominasyon",
@@ -15547,6 +15694,13 @@
      "model": "V11a",
      "score": 0.754,
      "date": "2026-11-20T23:47"
+    },
+    {
+     "team": "fairfriend",
+     "user": "fairfriend",
+     "model": "fairfriend-mi-stream-decoder-v5",
+     "score": 0.753,
+     "date": "2026-11-21T21:02"
     },
     {
      "team": "lxyxros",
@@ -15570,13 +15724,6 @@
      "date": "2026-11-16T20:29"
     },
     {
-     "team": "fairfriend",
-     "user": "fairfriend",
-     "model": "mi-stream-decoder-v4",
-     "score": 0.752,
-     "date": "2026-11-21T15:56"
-    },
-    {
      "team": "hongyi",
      "user": "hongyi",
      "model": "S2 spectral half warm8",
@@ -15596,6 +15743,13 @@
      "model": "",
      "score": 0.749,
      "date": "2026-11-17T00:50"
+    },
+    {
+     "team": "yiwang334",
+     "user": "yiwang334",
+     "model": "test",
+     "score": 0.748,
+     "date": "2026-11-21T22:57"
     },
     {
      "team": "whiteram",
@@ -15990,6 +16144,13 @@
      "date": "2026-11-07T10:51"
     },
     {
+     "team": "rahulk",
+     "user": "rahulk",
+     "model": "kestrel",
+     "score": 0.692,
+     "date": "2026-11-21T19:58"
+    },
+    {
      "team": "xcs0406",
      "user": "xcs0406",
      "model": "Track2-v34-CBraMod-Covariance",
@@ -16205,6 +16366,13 @@
      "model": "",
      "score": 0.63,
      "date": "2026-11-09T09:08"
+    },
+    {
+     "team": "\u590d\u65e6\u5927\u5b66AI4S\u6218\u961f",
+     "user": "kenny0611",
+     "model": "",
+     "score": 0.63,
+     "date": "2026-11-21T21:04"
     },
     {
      "team": "roxyrocks",
@@ -16480,13 +16648,6 @@
      "date": "2026-11-05T01:04"
     },
     {
-     "team": "kenny0611",
-     "user": "kenny0611",
-     "model": "",
-     "score": 0.533,
-     "date": "2026-11-08T18:39"
-    },
-    {
      "team": "zhuoyu",
      "user": "zhuoyu",
      "model": "",
@@ -16527,6 +16688,13 @@
      "model": "",
      "score": 0.517,
      "date": "2026-11-20T17:56"
+    },
+    {
+     "team": "peuvrierm",
+     "user": "peuvrierm",
+     "model": "",
+     "score": 0.513,
+     "date": "2026-11-21T20:58"
     },
     {
      "team": "kimjieun",
@@ -16645,11 +16813,6 @@
      "team": "ETRI_EnSeption"
     },
     {
-     "date": "2026-11-19T09:53",
-     "score": 0.859,
-     "team": "desmondzee"
-    },
-    {
      "date": "2026-11-19T19:39",
      "score": 0.86,
      "team": "PNPL"
@@ -16658,6 +16821,11 @@
      "date": "2026-11-20T21:54",
      "score": 0.872,
      "team": "nobelsu"
+    },
+    {
+     "date": "2026-11-21T19:33",
+     "score": 0.873,
+     "team": "desmondzee"
     }
    ]
   },
@@ -16670,16 +16838,23 @@
    "label": "Seen/unseen macro W-bMAE (s)",
    "higher": false,
    "color": "#D55E00",
-   "participants": 899,
+   "participants": 900,
    "prec": 2,
    "leader": {
-    "team": "tcs2012",
-    "user": "tcs2012",
-    "model": "s15",
+    "team": "cool_eeg_winner",
+    "user": "csun8109",
+    "model": "v22f_r05",
     "score": 31.59,
-    "date": "2026-11-20T07:16"
+    "date": "2026-11-21T22:46"
    },
    "rows": [
+    {
+     "team": "cool_eeg_winner",
+     "user": "csun8109",
+     "model": "v22f_r05",
+     "score": 31.59,
+     "date": "2026-11-21T22:46"
+    },
     {
      "team": "tcs2012",
      "user": "tcs2012",
@@ -16709,6 +16884,13 @@
      "date": "2026-11-21T08:30"
     },
     {
+     "team": "KULMIT",
+     "user": "stylmo",
+     "model": "",
+     "score": 31.76,
+     "date": "2026-11-21T22:40"
+    },
+    {
      "team": "MannasAI",
      "user": "Mahir",
      "model": "raj",
@@ -16723,11 +16905,11 @@
      "date": "2026-11-19T12:00"
     },
     {
-     "team": "KULMIT",
-     "user": "stylmo",
-     "model": "",
-     "score": 31.9,
-     "date": "2026-11-21T18:31"
+     "team": "wetiqe",
+     "user": "wetiqe",
+     "model": "OMNI-INTELLEGENCE FINAL VERSION",
+     "score": 31.93,
+     "date": "2026-11-21T19:53"
     },
     {
      "team": "TANXIN",
@@ -16751,6 +16933,13 @@
      "date": "2026-11-21T15:18"
     },
     {
+     "team": "KU_MAILAB",
+     "user": "wooluck98",
+     "model": "",
+     "score": 32.07,
+     "date": "2026-11-21T20:46"
+    },
+    {
      "team": "KULMIT",
      "user": "kkontras",
      "model": "",
@@ -16758,25 +16947,11 @@
      "date": "2026-11-19T21:33"
     },
     {
-     "team": "KU_MAILAB",
-     "user": "wooluck98",
-     "model": "",
-     "score": 32.14,
-     "date": "2026-11-20T15:54"
-    },
-    {
      "team": "ParsaYousefi",
      "user": "ParsaYousefi",
      "model": "",
      "score": 32.14,
      "date": "2026-11-19T12:38"
-    },
-    {
-     "team": "wetiqe",
-     "user": "wetiqe",
-     "model": "OMNI-INTELLEGENCE",
-     "score": 32.25,
-     "date": "2026-11-21T12:42"
     },
     {
      "team": "YX",
@@ -16912,6 +17087,13 @@
      "date": "2026-11-19T23:10"
     },
     {
+     "team": "mehular",
+     "user": "mehular",
+     "model": "",
+     "score": 33.08,
+     "date": "2026-11-21T22:02"
+    },
+    {
      "team": "InsomniadB",
      "user": "behradbeyglo",
      "model": "",
@@ -16926,11 +17108,11 @@
      "date": "2026-11-21T07:07"
     },
     {
-     "team": "mehular",
-     "user": "mehular",
+     "team": "LIN-BTU-AI",
+     "user": "mkuhn99",
      "model": "",
-     "score": 33.19,
-     "date": "2026-11-21T15:25"
+     "score": 33.13,
+     "date": "2026-11-21T22:13"
     },
     {
      "team": "Les Corps Calleux",
@@ -16950,8 +17132,8 @@
      "team": "yongqi",
      "user": "yongqi",
      "model": "",
-     "score": 33.31,
-     "date": "2026-11-21T10:45"
+     "score": 33.26,
+     "date": "2026-11-21T22:55"
     },
     {
      "team": "root447",
@@ -17021,14 +17203,7 @@
      "user": "yiguofan",
      "model": "",
      "score": 33.74,
-     "date": "2026-11-20T17:53"
-    },
-    {
-     "team": "LIN-BTU-AI",
-     "user": "mkuhn99",
-     "model": "",
-     "score": 33.75,
-     "date": "2026-11-20T09:22"
+     "date": "2026-11-21T22:28"
     },
     {
      "team": "aimarsilvan",
@@ -17040,9 +17215,9 @@
     {
      "team": "joss-diz",
      "user": "joss-diz",
-     "model": "sealed-07",
-     "score": 34.08,
-     "date": "2026-11-20T08:00"
+     "model": "sealed-10",
+     "score": 33.9,
+     "date": "2026-11-21T20:18"
     },
     {
      "team": "JLShen",
@@ -17050,6 +17225,13 @@
      "model": "9401f16f",
      "score": 34.1,
      "date": "2026-11-18T00:02"
+    },
+    {
+     "team": "chienz48",
+     "user": "chienz48",
+     "model": "",
+     "score": 34.11,
+     "date": "2026-11-21T21:39"
     },
     {
      "team": "deep07",
@@ -17115,6 +17297,13 @@
      "date": "2026-11-21T13:02"
     },
     {
+     "team": "jjlei",
+     "user": "jjlei",
+     "model": "track03_jj_ens_v19",
+     "score": 34.49,
+     "date": "2026-11-21T20:18"
+    },
+    {
      "team": "Swathi Baskar",
      "user": "Swathi Baskar",
      "model": "",
@@ -17127,13 +17316,6 @@
      "model": "useful",
      "score": 34.54,
      "date": "2026-11-21T16:42"
-    },
-    {
-     "team": "jjlei",
-     "user": "jjlei",
-     "model": "track03_jj_ens_v16",
-     "score": 34.62,
-     "date": "2026-11-19T19:34"
     },
     {
      "team": "juntangw",
@@ -17150,6 +17332,13 @@
      "date": "2026-11-21T08:00"
     },
     {
+     "team": "ugotanielian",
+     "user": "ugotanielian",
+     "model": "12",
+     "score": 34.77,
+     "date": "2026-11-21T22:10"
+    },
+    {
      "team": "perenn1s",
      "user": "perenn1s",
      "model": "",
@@ -17157,11 +17346,11 @@
      "date": "2026-11-19T03:27"
     },
     {
-     "team": "chienz48",
-     "user": "chienz48",
+     "team": "alpzn",
+     "user": "alpzn",
      "model": "",
-     "score": 34.88,
-     "date": "2026-11-20T21:04"
+     "score": 34.92,
+     "date": "2026-11-21T21:49"
     },
     {
      "team": "agipilled",
@@ -17171,6 +17360,13 @@
      "date": "2026-11-21T10:40"
     },
     {
+     "team": "issambenamara",
+     "user": "issambenamara",
+     "model": "",
+     "score": 35.08,
+     "date": "2026-11-21T20:56"
+    },
+    {
      "team": "huaning",
      "user": "huaning",
      "model": "",
@@ -17178,25 +17374,11 @@
      "date": "2026-11-21T03:17"
     },
     {
-     "team": "ugotanielian",
-     "user": "ugotanielian",
-     "model": "9",
-     "score": 35.23,
-     "date": "2026-11-20T11:30"
-    },
-    {
-     "team": "alpzn",
-     "user": "alpzn",
-     "model": "",
-     "score": 35.23,
-     "date": "2026-11-21T19:24"
-    },
-    {
      "team": "dunktra",
      "user": "dunktra",
      "model": "",
-     "score": 35.27,
-     "date": "2026-11-19T01:11"
+     "score": 35.24,
+     "date": "2026-11-21T20:12"
     },
     {
      "team": "rod_ferro",
@@ -17395,6 +17577,13 @@
      "date": "2026-11-18T14:15"
     },
     {
+     "team": "murakami-shoya",
+     "user": "murakami-shoya",
+     "model": "",
+     "score": 36.84,
+     "date": "2026-11-21T22:55"
+    },
+    {
      "team": "shrutz",
      "user": "shrutz",
      "model": "staged_gru_two_readers",
@@ -17437,6 +17626,13 @@
      "date": "2026-11-18T10:07"
     },
     {
+     "team": "SITBCI",
+     "user": "pengwanning",
+     "model": "",
+     "score": 37.19,
+     "date": "2026-11-21T22:26"
+    },
+    {
      "team": "sudharshan",
      "user": "sudharshan",
      "model": "",
@@ -17475,8 +17671,8 @@
      "team": "edgartejerina",
      "user": "edgartejerina",
      "model": "",
-     "score": 37.73,
-     "date": "2026-11-20T23:12"
+     "score": 37.66,
+     "date": "2026-11-21T22:47"
     },
     {
      "team": "pavlos",
@@ -17549,13 +17745,6 @@
      "date": "2026-11-19T04:05"
     },
     {
-     "team": "murakami-shoya",
-     "user": "murakami-shoya",
-     "model": "",
-     "score": 38.67,
-     "date": "2026-11-21T19:05"
-    },
-    {
      "team": "kristal",
      "user": "kristal",
      "model": "",
@@ -17589,6 +17778,13 @@
      "model": "",
      "score": 38.95,
      "date": "2026-11-21T15:04"
+    },
+    {
+     "team": "jarmckcai",
+     "user": "jarmckcai",
+     "model": "Causal Muse Crop Robust Near Expert",
+     "score": 39.21,
+     "date": "2026-11-21T22:56"
     },
     {
      "team": "quoc-emotiv",
@@ -17647,11 +17843,25 @@
      "date": "2026-11-20T19:30"
     },
     {
+     "team": "isemenkov",
+     "user": "isemenkov",
+     "model": "",
+     "score": 39.99,
+     "date": "2026-11-21T22:48"
+    },
+    {
      "team": "Coconut Lassi",
      "user": "harizz076",
      "model": "",
      "score": 40.03,
      "date": "2026-11-11T12:08"
+    },
+    {
+     "team": "jonnyschindler",
+     "user": "jonnyschindler",
+     "model": "",
+     "score": 40.04,
+     "date": "2026-11-21T22:52"
     },
     {
      "team": "sudharsan-22",
@@ -17710,13 +17920,6 @@
      "date": "2026-11-17T08:01"
     },
     {
-     "team": "csun8109",
-     "user": "csun8109",
-     "model": "q35",
-     "score": 40.83,
-     "date": "2026-11-15T20:35"
-    },
-    {
      "team": "efelez15",
      "user": "efelez15",
      "model": "",
@@ -17766,13 +17969,6 @@
      "date": "2026-11-19T01:00"
     },
     {
-     "team": "jonnyschindler",
-     "user": "jonnyschindler",
-     "model": "",
-     "score": 41.95,
-     "date": "2026-11-21T18:54"
-    },
-    {
      "team": "ismail_sutdonduran",
      "user": "ismail_sutdonduran",
      "model": "ensemble_full_3seed",
@@ -17801,13 +17997,6 @@
      "date": "2026-11-21T14:39"
     },
     {
-     "team": "isemenkov",
-     "user": "isemenkov",
-     "model": "",
-     "score": 42.54,
-     "date": "2026-11-18T21:44"
-    },
-    {
      "team": "wangpj",
      "user": "wangpj",
      "model": "",
@@ -17827,6 +18016,13 @@
      "model": "",
      "score": 42.74,
      "date": "2026-11-18T18:11"
+    },
+    {
+     "team": "noamsgl",
+     "user": "noamsgl",
+     "model": "LSA-Filterbank ctx600p4 feat (98e74d24 s33)",
+     "score": 42.75,
+     "date": "2026-11-21T19:51"
     },
     {
      "team": "saltytaro",
@@ -18233,19 +18429,19 @@
    "participants": 743,
    "prec": 2,
    "leader": {
-    "team": "MindLab",
-    "user": "MindLab",
+    "team": "MIND Lab @ SJTU",
+    "user": "Chenyun Dai",
     "model": "",
-    "score": 13.54,
-    "date": "2026-11-19T15:21"
+    "score": 13.48,
+    "date": "2026-11-21T17:49"
    },
    "rows": [
     {
-     "team": "MindLab",
-     "user": "MindLab",
+     "team": "MIND Lab @ SJTU",
+     "user": "Chenyun Dai",
      "model": "",
-     "score": 13.54,
-     "date": "2026-11-19T15:21"
+     "score": 13.48,
+     "date": "2026-11-21T17:49"
     },
     {
      "team": "tom_ml",
@@ -18262,6 +18458,20 @@
      "date": "2026-11-21T14:38"
     },
     {
+     "team": "comradepepega",
+     "user": "comradepepega",
+     "model": "",
+     "score": 13.7,
+     "date": "2026-11-21T19:56"
+    },
+    {
+     "team": "CortixAI",
+     "user": "suliwang",
+     "model": "",
+     "score": 13.7,
+     "date": "2026-11-21T22:32"
+    },
+    {
      "team": "PretrainMAXxing",
      "user": "JustusMzB",
      "model": "\u2570(\u00b0\u25bd\u00b0)\u256fPose-Mogger\u2570(\u00b0\u25bd\u00b0)\u256f",
@@ -18274,13 +18484,6 @@
      "model": "openemg.org",
      "score": 13.78,
      "date": "2026-11-21T16:28"
-    },
-    {
-     "team": "CortixAI",
-     "user": "suliwang",
-     "model": "",
-     "score": 13.82,
-     "date": "2026-11-20T23:01"
     },
     {
      "team": "JLShen",
@@ -18332,13 +18535,6 @@
      "date": "2026-11-16T00:52"
     },
     {
-     "team": "comradepepega",
-     "user": "comradepepega",
-     "model": "",
-     "score": 14.09,
-     "date": "2026-11-17T19:08"
-    },
-    {
      "team": "vittoriaoberto",
      "user": "vittoriaoberto",
      "model": "",
@@ -18386,6 +18582,13 @@
      "model": "",
      "score": 14.22,
      "date": "2026-11-20T16:00"
+    },
+    {
+     "team": "azzzeret",
+     "user": "azzzeret",
+     "model": "Aligned ensemble",
+     "score": 14.23,
+     "date": "2026-11-21T20:42"
     },
     {
      "team": "Tekra labs",
@@ -18493,18 +18696,18 @@
      "date": "2026-11-21T03:03"
     },
     {
+     "team": "bpm",
+     "user": "yenho",
+     "model": "",
+     "score": 14.68,
+     "date": "2026-11-21T21:05"
+    },
+    {
      "team": "tengjiaoyu",
      "user": "tengjiaoyu",
      "model": "submission1",
      "score": 14.69,
      "date": "2026-11-04T23:16"
-    },
-    {
-     "team": "azzzeret",
-     "user": "azzzeret",
-     "model": "Spectral mix",
-     "score": 14.71,
-     "date": "2026-11-19T18:27"
     },
     {
      "team": "zenbeads",
@@ -18640,6 +18843,13 @@
      "date": "2026-11-21T00:11"
     },
     {
+     "team": "LY",
+     "user": "LY",
+     "model": "",
+     "score": 15.14,
+     "date": "2026-11-21T22:12"
+    },
+    {
      "team": "chenyefei",
      "user": "chenyefei",
      "model": "",
@@ -18673,13 +18883,6 @@
      "model": "test_final",
      "score": 15.21,
      "date": "2026-11-21T16:41"
-    },
-    {
-     "team": "yenho",
-     "user": "yenho",
-     "model": "bpm",
-     "score": 15.25,
-     "date": "2026-11-12T20:56"
     },
     {
      "team": "Olymatrix",
@@ -18759,13 +18962,6 @@
      "date": "2026-11-09T09:18"
     },
     {
-     "team": "LY",
-     "user": "LY",
-     "model": "",
-     "score": 15.54,
-     "date": "2026-11-18T14:13"
-    },
-    {
      "team": "YX",
      "user": "YX",
      "model": "",
@@ -18778,6 +18974,13 @@
      "model": "",
      "score": 15.57,
      "date": "2026-11-21T17:29"
+    },
+    {
+     "team": "isemenkov",
+     "user": "isemenkov",
+     "model": "",
+     "score": 15.59,
+     "date": "2026-11-21T22:09"
     },
     {
      "team": "abe_lincoln",
@@ -18843,13 +19046,6 @@
      "date": "2026-11-18T16:38"
     },
     {
-     "team": "isemenkov",
-     "user": "isemenkov",
-     "model": "",
-     "score": 15.77,
-     "date": "2026-11-21T16:35"
-    },
-    {
      "team": "emilzawistowski",
      "user": "emilzawistowski",
      "model": "submissions/final10_v6_98k4_196k4.zip",
@@ -18906,11 +19102,25 @@
      "date": "2026-11-06T06:55"
     },
     {
+     "team": "KU_MAILAB",
+     "user": "jmokim",
+     "model": "CM_LastDancd",
+     "score": 15.89,
+     "date": "2026-11-21T21:59"
+    },
+    {
      "team": "nan-he",
      "user": "nan-he",
      "model": "",
      "score": 15.9,
      "date": "2026-11-20T17:15"
+    },
+    {
+     "team": "rohitravi",
+     "user": "rohitravi",
+     "model": "",
+     "score": 15.9,
+     "date": "2026-11-21T21:07"
     },
     {
      "team": "ttt5600",
@@ -19088,6 +19298,13 @@
      "date": "2026-11-20T10:08"
     },
     {
+     "team": "igorrr",
+     "user": "igorrr",
+     "model": "",
+     "score": 16.43,
+     "date": "2026-11-21T19:27"
+    },
+    {
      "team": "noiroao",
      "user": "noiroao",
      "model": "",
@@ -19128,13 +19345,6 @@
      "model": "MultiFoundation-Kalman-EMG2Pose",
      "score": 16.47,
      "date": "2026-11-05T06:45"
-    },
-    {
-     "team": "igorrr",
-     "user": "igorrr",
-     "model": "",
-     "score": 16.51,
-     "date": "2026-11-21T04:13"
     },
     {
      "team": "zhangguochang",
@@ -19184,6 +19394,13 @@
      "model": "SpecCore-VEMG2Pose-FullTrain-v1",
      "score": 16.77,
      "date": "2026-11-07T03:14"
+    },
+    {
+     "team": "Swathi Baskar",
+     "user": "Swathi Baskar",
+     "model": "",
+     "score": 16.8,
+     "date": "2026-11-21T20:48"
     },
     {
      "team": "judeswallis",
@@ -19326,13 +19543,6 @@
      "date": "2026-11-15T16:24"
     },
     {
-     "team": "KU_MAILAB",
-     "user": "jmokim",
-     "model": "last dance",
-     "score": 20.19,
-     "date": "2026-11-21T15:09"
-    },
-    {
      "team": "arnaultcaillet",
      "user": "arnaultcaillet",
      "model": "",
@@ -19392,9 +19602,9 @@
      "team": "tom_ml"
     },
     {
-     "date": "2026-11-19T15:21",
-     "score": 13.54,
-     "team": "MindLab"
+     "date": "2026-11-21T17:49",
+     "score": 13.48,
+     "team": "MIND Lab @ SJTU"
     }
    ]
   }
